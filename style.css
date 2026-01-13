@@ -1,0 +1,84 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-image: url(../../Pictures/IMG-20251117-WA0000.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(230, 219, 197);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+ /* Header */
+ header {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    overflow: hidden;
+ }
+
+ .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+    font-weight: 300;
+ }
+
+
+ .logo {
+    font-family: 'Times New Roman', Times, serif;
+    
+ }
+
+ .det {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-left: -2%;
+ }
+
+ .det a{
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+    transition: color 0.2s;
+    text-decoration: none;
+    color: inherit;
+    z-index: 999;
+ }
+
+ .det a:hover{
+    color: #3e4dd8;
+ }
+
+ .sec2 button a {
+   text-decoration: none;
+   padding: 4px;
+ }
+
+ .footer {
+   background: #0a0a0a;
+   color: white;
+   padding: 40px ;
+ }
+
+ @media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+
+ 
